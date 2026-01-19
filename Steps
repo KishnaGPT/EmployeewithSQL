@@ -1,0 +1,35 @@
+Steps to Create a .NET Core API and Bind Data to Frontend
+
+Step 1: I created an ASP.NET Core Web API project using Visual Studio based on the MVC architecture.
+
+Step 2: I installed the following NuGet packages:
+Entity Framework Core Tools – for database management and migrations
+Entity Framework Core SQL Server – to connect the application with SQL Server
+
+These packages allow the Web API to communicate with the SQL Server database.
+
+Step 3: I installed Microsoft SQL Server and created a database named Company.
+An Employees table was created to store employee information.
+
+Step 4: I added the SQL Server connection string in the application configuration file using the correct server instance name and Windows Authentication.
+
+Step 5: I created an Employee model class to represent the Employees table structure inside the application.
+
+Step 6: DbContext class was created to manage communication between the application and the SQL Server database using Entity Framework Core.
+
+Step 7: An EmployeesController was created to fetch employee data from the database and return it as a REST API response in JSON format.
+
+Step 8: Enable CORS and Static Files
+CORS was enabled to allow frontend access to the API.
+Static file support was enabled so the index page loads automatically when the application runs.
+
+Step 9: Create Frontend Page
+An index.html frontend page was created to display employee data in a table format by consuming the API.
+
+Step 10: Run and Verify Output
+When the application runs:
+
+-The API starts on localhost
+-The frontend page loads automatically
+-Employee data is fetched from the database
+-Data is displayed on the webpage
